@@ -1,0 +1,11 @@
+# Sample placeholder for data directory
+# This directory will contain datasets used for testing and examples
+
+# Example directory structure:
+# data/
+#   ├── sample_reviews.csv
+#   ├── sample_reviews_analyzed.csv
+#   ├── multilingual_texts.json
+#   └── test_dataset.csv
+
+# Note: Actual data files are gitignored for privacy and size reasons
